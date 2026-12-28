@@ -1,0 +1,35 @@
+{
+  "version": "2026-12-29",
+  "countdown": {
+    "title": "IPMAT Indore 2027",
+    "subtitle": "Saturday, April 24, 2027 · Afternoon Shift (CBT)",
+    "badge": "Confirmed Exam Date · Announced Nov 9, 2026",
+    "isoDate": "2027-04-24T14:00:00+05:30"
+  },
+  "announcements": [
+    {
+      "id": "ann-indore-2027",
+      "date": "2026-11-09",
+      "title": "IPMAT Indore 2027 Exam Date Announced",
+      "detail": "IIM Indore confirmed Saturday, April 24, 2027 (afternoon shift). Detailed notification & registration window expected Feb 2027.",
+      "status": "Official",
+      "url": "https://www.iimidr.ac.in"
+    },
+    {
+      "id": "ann-rohtak-2027",
+      "date": "2026-12-17",
+      "title": "IPMAT Rohtak 2027 Notification Awaited",
+      "detail": "Official 2027 dates are not out yet. Registration typically opens early Feb 2027 for a mid-May 2027 exam.",
+      "status": "Awaiting",
+      "url": "https://www.iimrohtak.ac.in"
+    },
+    {
+      "id": "ann-jipmat-2027",
+      "date": "2026-12-15",
+      "title": "JIPMAT 2027 (IIM Jammu & Bodh Gaya) Pending",
+      "detail": "NTA has not released the 2027 schedule yet. Expected registration: Mar–May 2027; exam expected early June 2027.",
+      "status": "Awaiting",
+      "url": "https://exams.nta.nic.in"
+    }
+  ]
+}
